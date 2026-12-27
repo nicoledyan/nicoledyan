@@ -1,7 +1,7 @@
 [![Nicole Arvidsson in ASCII lettering beside a Warrior II pose](header.png)](https://nicoledyan.github.io/)
 
 
-I’m a staff software engineer working on data platforms and analytics.
+I’m Nicole Arvidsson (known online as **nicoledyan**), a staff software engineer working on backend systems, data platforms and analytics.
 
 Most of my side projects start with something I wish I had.
 
